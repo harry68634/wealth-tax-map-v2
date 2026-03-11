@@ -135,7 +135,7 @@ layer.bindPopup(popupContent);
 
 
 // load Europe GeoJSON
-fetch("europe.geojson")
+fetch("./europe.geojson")
 
 .then(res => res.json())
 
@@ -173,4 +173,5 @@ legend.addTo(map);
 </script>
 
 </body>
+
 </html>
